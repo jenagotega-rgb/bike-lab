@@ -10,3 +10,7 @@ __pycache__/
 .idea/
 .vscode/
 .DS_Store
+*.md
+*.markdown
+tests/
+*.bundle
