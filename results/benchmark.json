@@ -1,0 +1,8 @@
+{
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "torch": "2.8.0+cu128",
+  "python": "3.12.10",
+  "cpu_ms": 1.027623999999984,
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "gpu_ms": 1.9232616666658942
+}

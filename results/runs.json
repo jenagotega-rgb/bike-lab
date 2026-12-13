@@ -1,0 +1,2243 @@
+[
+  {
+    "id": "point_hr_s17",
+    "k": 0,
+    "hour": true,
+    "seed": 17,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15073,
+    "trainable": 15073,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 3130.55859375,
+    "best_epoch": 21,
+    "epochs": 33,
+    "steps": 1584,
+    "seconds": 1.4132922000012513
+  },
+  {
+    "id": "point_hr_s42",
+    "k": 0,
+    "hour": true,
+    "seed": 42,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15073,
+    "trainable": 15073,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 3174.15673828125,
+    "best_epoch": 25,
+    "epochs": 37,
+    "steps": 1776,
+    "seconds": 1.5712810999993962
+  },
+  {
+    "id": "point_hr_s91",
+    "k": 0,
+    "hour": true,
+    "seed": 91,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15073,
+    "trainable": 15073,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 3232.073486328125,
+    "best_epoch": 26,
+    "epochs": 38,
+    "steps": 1824,
+    "seconds": 1.6231555000013032
+  },
+  {
+    "id": "k1_hr_s17",
+    "k": 1,
+    "hour": true,
+    "seed": 17,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15170,
+    "trainable": 15170,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.13079021871089935,
+    "best_epoch": 19,
+    "epochs": 31,
+    "steps": 1488,
+    "seconds": 1.9355802999989464
+  },
+  {
+    "id": "k1_hr_s42",
+    "k": 1,
+    "hour": true,
+    "seed": 42,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15170,
+    "trainable": 15170,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.12636026740074158,
+    "best_epoch": 14,
+    "epochs": 26,
+    "steps": 1248,
+    "seconds": 1.4689565999983643
+  },
+  {
+    "id": "k1_hr_s91",
+    "k": 1,
+    "hour": true,
+    "seed": 91,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15170,
+    "trainable": 15170,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.14178802073001862,
+    "best_epoch": 18,
+    "epochs": 30,
+    "steps": 1440,
+    "seconds": 1.5023428999993484
+  },
+  {
+    "id": "k2_hr_s17",
+    "k": 2,
+    "hour": true,
+    "seed": 17,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15558,
+    "trainable": 15558,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.17465057969093323,
+    "best_epoch": 9,
+    "epochs": 21,
+    "steps": 1008,
+    "seconds": 1.1672662999999375
+  },
+  {
+    "id": "k2_hr_s42",
+    "k": 2,
+    "hour": true,
+    "seed": 42,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15558,
+    "trainable": 15558,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.11523578315973282,
+    "best_epoch": 7,
+    "epochs": 19,
+    "steps": 912,
+    "seconds": 1.053263899999365
+  },
+  {
+    "id": "k2_hr_s91",
+    "k": 2,
+    "hour": true,
+    "seed": 91,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15558,
+    "trainable": 15558,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.12784917652606964,
+    "best_epoch": 19,
+    "epochs": 31,
+    "steps": 1488,
+    "seconds": 1.9661387000010109
+  },
+  {
+    "id": "k3_hr_s17",
+    "k": 3,
+    "hour": true,
+    "seed": 17,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15849,
+    "trainable": 15849,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.16388975083827972,
+    "best_epoch": 11,
+    "epochs": 23,
+    "steps": 1104,
+    "seconds": 1.2848737000017536
+  },
+  {
+    "id": "k3_hr_s42",
+    "k": 3,
+    "hour": true,
+    "seed": 42,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15849,
+    "trainable": 15849,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.20551039278507233,
+    "best_epoch": 13,
+    "epochs": 25,
+    "steps": 1200,
+    "seconds": 1.3799895000015567
+  },
+  {
+    "id": "k3_hr_s91",
+    "k": 3,
+    "hour": true,
+    "seed": 91,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 15849,
+    "trainable": 15849,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.15663006901741028,
+    "best_epoch": 17,
+    "epochs": 29,
+    "steps": 1392,
+    "seconds": 1.6946900999996615
+  },
+  {
+    "id": "k5_hr_s17",
+    "k": 5,
+    "hour": true,
+    "seed": 17,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 16431,
+    "trainable": 16431,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.22399313747882843,
+    "best_epoch": 12,
+    "epochs": 24,
+    "steps": 1152,
+    "seconds": 1.3872041000004174
+  },
+  {
+    "id": "k5_hr_s42",
+    "k": 5,
+    "hour": true,
+    "seed": 42,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 16431,
+    "trainable": 16431,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.14190632104873657,
+    "best_epoch": 20,
+    "epochs": 32,
+    "steps": 1536,
+    "seconds": 1.9020543999995425
+  },
+  {
+    "id": "k5_hr_s91",
+    "k": 5,
+    "hour": true,
+    "seed": 91,
+    "lr": 0.003,
+    "inputs": 58,
+    "width": 96,
+    "parameters": 16431,
+    "trainable": 16431,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": -0.19102099537849426,
+    "best_epoch": 20,
+    "epochs": 32,
+    "steps": 1536,
+    "seconds": 1.8214748999998847
+  },
+  {
+    "id": "k1_nohr_s17",
+    "k": 1,
+    "hour": false,
+    "seed": 17,
+    "lr": 0.003,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 12866,
+    "trainable": 12866,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.368992567062378,
+    "best_epoch": 5,
+    "epochs": 17,
+    "steps": 816,
+    "seconds": 0.8489081999991868
+  },
+  {
+    "id": "k1_nohr_s42",
+    "k": 1,
+    "hour": false,
+    "seed": 42,
+    "lr": 0.003,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 12866,
+    "trainable": 12866,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.3510469198226929,
+    "best_epoch": 14,
+    "epochs": 26,
+    "steps": 1248,
+    "seconds": 1.2574385999996593
+  },
+  {
+    "id": "k1_nohr_s91",
+    "k": 1,
+    "hour": false,
+    "seed": 91,
+    "lr": 0.003,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 12866,
+    "trainable": 12866,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.373411774635315,
+    "best_epoch": 3,
+    "epochs": 15,
+    "steps": 720,
+    "seconds": 0.7402656999997816
+  },
+  {
+    "id": "k2_nohr_s17",
+    "k": 2,
+    "hour": false,
+    "seed": 17,
+    "lr": 0.003,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 13254,
+    "trainable": 13254,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.1805115938186646,
+    "best_epoch": 9,
+    "epochs": 21,
+    "steps": 1008,
+    "seconds": 1.1865212999996402
+  },
+  {
+    "id": "k2_nohr_s42",
+    "k": 2,
+    "hour": false,
+    "seed": 42,
+    "lr": 0.003,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 13254,
+    "trainable": 13254,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.1907281875610352,
+    "best_epoch": 5,
+    "epochs": 17,
+    "steps": 816,
+    "seconds": 1.132311099999697
+  },
+  {
+    "id": "k2_nohr_s91",
+    "k": 2,
+    "hour": false,
+    "seed": 91,
+    "lr": 0.003,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 13254,
+    "trainable": 13254,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.2008377313613892,
+    "best_epoch": 8,
+    "epochs": 20,
+    "steps": 960,
+    "seconds": 1.0708082999990438
+  },
+  {
+    "id": "k3_nohr_s17",
+    "k": 3,
+    "hour": false,
+    "seed": 17,
+    "lr": 0.001,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 13545,
+    "trainable": 13545,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.13737952709198,
+    "best_epoch": 26,
+    "epochs": 38,
+    "steps": 1824,
+    "seconds": 2.0791711000028954
+  },
+  {
+    "id": "k3_nohr_s42",
+    "k": 3,
+    "hour": false,
+    "seed": 42,
+    "lr": 0.001,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 13545,
+    "trainable": 13545,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.1551042795181274,
+    "best_epoch": 17,
+    "epochs": 29,
+    "steps": 1392,
+    "seconds": 1.58264920000056
+  },
+  {
+    "id": "k3_nohr_s91",
+    "k": 3,
+    "hour": false,
+    "seed": 91,
+    "lr": 0.001,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 13545,
+    "trainable": 13545,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.1321159601211548,
+    "best_epoch": 20,
+    "epochs": 32,
+    "steps": 1536,
+    "seconds": 1.7571841000003587
+  },
+  {
+    "id": "k5_nohr_s17",
+    "k": 5,
+    "hour": false,
+    "seed": 17,
+    "lr": 0.001,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 14127,
+    "trainable": 14127,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.1525295972824097,
+    "best_epoch": 16,
+    "epochs": 28,
+    "steps": 1344,
+    "seconds": 1.6370488000002297
+  },
+  {
+    "id": "k5_nohr_s42",
+    "k": 5,
+    "hour": false,
+    "seed": 42,
+    "lr": 0.001,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 14127,
+    "trainable": 14127,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.1375354528427124,
+    "best_epoch": 14,
+    "epochs": 26,
+    "steps": 1248,
+    "seconds": 1.4602872000023126
+  },
+  {
+    "id": "k5_nohr_s91",
+    "k": 5,
+    "hour": false,
+    "seed": 91,
+    "lr": 0.001,
+    "inputs": 34,
+    "width": 96,
+    "parameters": 14127,
+    "trainable": 14127,
+    "device": "cpu",
+    "config": {
+      "seeds": [
+        17,
+        42,
+        91
+      ],
+      "selection_seed": 123,
+      "rates": [
+        0.001,
+        0.003
+      ],
+      "batch": 256,
+      "epochs": 100,
+      "patience": 12,
+      "width": 96,
+      "weight_decay": 0.0001,
+      "clip": 5.0,
+      "models": [
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ],
+      "peak_hours": [
+        7,
+        8,
+        9,
+        16,
+        17,
+        18
+      ],
+      "device": "cpu",
+      "threads": 1
+    },
+    "best": 1.1354914903640747,
+    "best_epoch": 17,
+    "epochs": 29,
+    "steps": 1392,
+    "seconds": 1.6298793999999361
+  }
+]
